@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MêÂ³dulo 3.1: O que êÂ© Ollama | Claude Code Open</title>
+  <title>Módulo 3.1: O que é Ollama | Claude Code Open</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -54,35 +54,7 @@
     html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -92,18 +64,18 @@
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ê°Å¸Â¤â</span>
+            <span class="text-2xl">🤖</span>
             <span class="font-bold text-lg hidden sm:inline">Claude Code Open</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-ccopen" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
             <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
           </a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors">
-            <span class="sm:hidden">T2</span><span class="hidden sm:inline">InstalaêÂ§êÂ£o</span>
+            <span class="sm:hidden">T2</span><span class="hidden sm:inline">Instalação</span>
           </a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10">
             <span class="sm:hidden">T3</span><span class="hidden sm:inline">Ollama Local</span>
@@ -112,7 +84,7 @@
             <span class="sm:hidden">T4</span><span class="hidden sm:inline">OpenRouter</span>
           </a>
           <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors">
-            <span class="sm:hidden">T5</span><span class="hidden sm:inline">Na PrêÂ¡tica</span>
+            <span class="sm:hidden">T5</span><span class="hidden sm:inline">Na Prática</span>
           </a>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
             <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20">
@@ -130,11 +102,11 @@
   <!-- BREADCRUMB -->
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-purple-400">InêÂ­cio</a>
+      <a href="../../index.html" class="hover:text-purple-400">Início</a>
       <span>/</span>
       <a href="index.html" class="hover:text-purple-400">Trilha 3</a>
       <span>/</span>
-      <span class="text-purple-400">MêÂ³dulo 3.1</span>
+      <span class="text-purple-400">Módulo 3.1</span>
     </div>
   </nav>
 
@@ -142,14 +114,14 @@
   <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">
-        MêâDULO 3.1
+        MÓDULO 3.1
       </span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â¦â¢ O que êÂ© Ollama</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">Entenda o Ollama: como ele roda modelos LLM localmente e por que êÂ© perfeito para usar com Claude Code de graêÂ§a.</p>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">🦙 O que é Ollama</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">Entenda o Ollama: como ele roda modelos LLM localmente e por que é perfeito para usar com Claude Code de graça.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">6</div>
-          <div class="text-xs text-neutral-400">TêÂ³picos</div>
+          <div class="text-xs text-neutral-400">Tópicos</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">25</div>
@@ -157,7 +129,7 @@
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">Inter.</div>
-          <div class="text-xs text-neutral-400">NêÂ­vel</div>
+          <div class="text-xs text-neutral-400">Nível</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">Teoria</div>
@@ -169,100 +141,100 @@
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
-    <!-- SEêâ¡êÆO 1: O que êÂ© Ollama -->
+    <!-- SEÇÃO 1: O que é Ollama -->
     <section id="topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold">ê°Å¸Â¦â¢ O que êÂ© Ollama</h2>
+        <h2 class="text-2xl font-bold">🦙 O que é Ollama</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        <strong class="text-purple-400">Ollama</strong> êÂ© um servidor local que roda modelos de linguagem (LLM) diretamente na sua mêÂ¡quina. Diferente dos serviêÂ§os em nuvem, nenhum dado sai do seu ambiente ê¢â¬â tudo acontece localmente, no seu prêÂ³prio hardware.
+        <strong class="text-purple-400">Ollama</strong> é um servidor local que roda modelos de linguagem (LLM) diretamente na sua máquina. Diferente dos serviços em nuvem, nenhum dado sai do seu ambiente — tudo acontece localmente, no seu próprio hardware.
       </p>
 
       <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸Â¦â¢</span> Conceito Principal
+          <span class="mr-2">🦙</span> Conceito Principal
         </h3>
-        <p class="text-neutral-300 mb-4">Ollama êÂ© um servidor local que roda modelos de linguagem (LLM) diretamente na sua mêÂ¡quina, sem enviar dados para nenhuma nuvem.</p>
+        <p class="text-neutral-300 mb-4">Ollama é um servidor local que roda modelos de linguagem (LLM) diretamente na sua máquina, sem enviar dados para nenhuma nuvem.</p>
         <ul class="space-y-2 text-neutral-300">
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span>Funciona como um daemon em background ê¢â¬â vocêÂª inicia uma vez e ele fica disponêÂ­vel</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span>Funciona como um daemon em background — você inicia uma vez e ele fica disponível</span>
           </li>
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span>ExpêÂµe uma API REST local acessêÂ­vel em <code class="bg-dark-700 px-1 rounded text-sm">localhost:11434</code></span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span>Expõe uma API REST local acessível em <code class="bg-dark-700 px-1 rounded text-sm">localhost:11434</code></span>
           </li>
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span>CompatêÂ­vel com o formato da API da OpenAI ê¢â¬â ferramentas existentes funcionam sem modificaêÂ§êÂ£o</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span>Compatível com o formato da API da OpenAI — ferramentas existentes funcionam sem modificação</span>
           </li>
         </ul>
       </div>
 
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸âÅ </span> Dados do Projeto
+          <span class="mr-2">📊</span> Dados do Projeto
         </h3>
         <ul class="space-y-2 text-neutral-300">
-          <li><strong>100+</strong> modelos disponêÂ­veis na biblioteca oficial (ollama.com/library)</li>
-          <li><strong>API compatêÂ­vel</strong> com OpenAI ê¢â¬â sem necessidade de adaptar cêÂ³digo</li>
+          <li><strong>100+</strong> modelos disponíveis na biblioteca oficial (ollama.com/library)</li>
+          <li><strong>API compatível</strong> com OpenAI — sem necessidade de adaptar código</li>
           <li><strong>Plataformas:</strong> Windows, macOS (Intel e Apple Silicon), Linux</li>
-          <li><strong>Open-source</strong> ê¢â¬â licenêÂ§a MIT, cêÂ³digo disponêÂ­vel no GitHub</li>
+          <li><strong>Open-source</strong> — licença MIT, código disponível no GitHub</li>
         </ul>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 2: Por que usar modelo local -->
+    <!-- SEÇÃO 2: Por que usar modelo local -->
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¡ Por que usar modelo local</h2>
+        <h2 class="text-2xl font-bold">💡 Por que usar modelo local</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Usar modelos locais oferece vantagens que os serviêÂ§os em nuvem simplesmente nêÂ£o conseguem superar: <strong class="text-purple-400">privacidade absoluta, custo zero por token e funcionamento offline</strong>. Para muitos casos de uso, isso muda completamente a equaêÂ§êÂ£o.
+        Usar modelos locais oferece vantagens que os serviços em nuvem simplesmente não conseguem superar: <strong class="text-purple-400">privacidade absoluta, custo zero por token e funcionamento offline</strong>. Para muitos casos de uso, isso muda completamente a equação.
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-          <h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Use Local quando</h4>
+          <h4 class="font-bold text-emerald-400 mb-4">✓ Use Local quando</h4>
           <ul class="space-y-3 text-neutral-300">
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>Dados confidenciais ou propriedade intelectual que nêÂ£o podem sair da empresa</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Dados confidenciais ou propriedade intelectual que não podem sair da empresa</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>Volume alto de requisiêÂ§êÂµes onde custo de API se tornaria proibitivo</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Volume alto de requisições onde custo de API se tornaria proibitivo</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>Desenvolvimento em ambientes sem acesso confiêÂ¡vel êÂ  internet</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Desenvolvimento em ambientes sem acesso confiável à internet</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>ExperimentaêÂ§êÂ£o e testes onde latêÂªncia de rede incomoda</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Experimentação e testes onde latência de rede incomoda</span>
             </li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-          <h4 class="font-bold text-red-400 mb-4">ê¢Åâ Prefira Nuvem quando</h4>
+          <h4 class="font-bold text-red-400 mb-4">✗ Prefira Nuvem quando</h4>
           <ul class="space-y-3 text-neutral-300">
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>Hardware limitado (menos de 8GB RAM) ê¢â¬â modelos êÂºteis nêÂ£o vêÂ£o caber</span>
+              <span class="text-red-400">✗</span>
+              <span>Hardware limitado (menos de 8GB RAM) — modelos úteis não vão caber</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>Tarefas que exigem mêÂ¡xima qualidade (Claude 3.7 Sonnet nêÂ£o roda local)</span>
+              <span class="text-red-400">✗</span>
+              <span>Tarefas que exigem máxima qualidade (Claude 3.7 Sonnet não roda local)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>Precisa de multimodal (imagens, vêÂ­deo) sem GPU potente</span>
+              <span class="text-red-400">✗</span>
+              <span>Precisa de multimodal (imagens, vídeo) sem GPU potente</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>Ambiente de produêÂ§êÂ£o onde SLA e escalabilidade sêÂ£o crêÂ­ticos</span>
+              <span class="text-red-400">✗</span>
+              <span>Ambiente de produção onde SLA e escalabilidade são críticos</span>
             </li>
           </ul>
         </div>
@@ -270,20 +242,20 @@
 
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-          <span class="mr-2">ê°Å¸âÂ°</span> Dica PrêÂ¡tica
+          <span class="mr-2">💰</span> Dica Prática
         </h3>
-        <p class="text-neutral-300">ApêÂ³s o download do modelo, o uso êÂ© <strong>100% gratuito</strong>. Um modelo de 20GB baixado uma êÂºnica vez pode ser usado ilimitadamente ê¢â¬â ideal para aprendizado, protêÂ³tipos e projetos pessoais onde tokens de API sairiam caro.</p>
+        <p class="text-neutral-300">Após o download do modelo, o uso é <strong>100% gratuito</strong>. Um modelo de 20GB baixado uma única vez pode ser usado ilimitadamente — ideal para aprendizado, protótipos e projetos pessoais onde tokens de API sairiam caro.</p>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 3: Como Ollama funciona -->
+    <!-- SEÇÃO 3: Como Ollama funciona -->
     <section id="topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â Como Ollama funciona</h2>
+        <h2 class="text-2xl font-bold">⚙️ Como Ollama funciona</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Por baixo dos panos, Ollama gerencia o ciclo de vida dos modelos automaticamente: carrega na memêÂ³ria quando necessêÂ¡rio e descarrega apêÂ³s inatividade. VocêÂª interage via <strong class="text-purple-400">API REST local</strong>.
+        Por baixo dos panos, Ollama gerencia o ciclo de vida dos modelos automaticamente: carrega na memória quando necessário e descarrega após inatividade. Você interage via <strong class="text-purple-400">API REST local</strong>.
       </p>
 
       <div class="space-y-6 mb-6">
@@ -292,9 +264,9 @@
             <span class="text-purple-400 font-bold">1</span>
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-            <h4 class="font-semibold text-white mb-2">InstalaêÂ§êÂ£o e InicializaêÂ§êÂ£o</h4>
-            <p class="text-sm text-neutral-400 mb-3">ApêÂ³s instalar, o Ollama inicia automaticamente como serviêÂ§o</p>
-            <p class="text-neutral-300 text-sm">No Linux, vira um serviêÂ§o systemd. No Mac/Windows, inicia com o sistema. O servidor fica escutando na porta 11434.</p>
+            <h4 class="font-semibold text-white mb-2">Instalação e Inicialização</h4>
+            <p class="text-sm text-neutral-400 mb-3">Após instalar, o Ollama inicia automaticamente como serviço</p>
+            <p class="text-neutral-300 text-sm">No Linux, vira um serviço systemd. No Mac/Windows, inicia com o sistema. O servidor fica escutando na porta 11434.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -303,8 +275,8 @@
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Ollama Serve</h4>
-            <p class="text-sm text-neutral-400 mb-3">O servidor HTTP êÂ© iniciado e fica aguardando requisiêÂ§êÂµes</p>
-            <p class="text-neutral-300 text-sm">ExpêÂµe dois conjuntos de endpoints: /api/* (nativo Ollama) e /v1/* (compatêÂ­vel OpenAI). Claude Code usa o endpoint /v1/chat/completions.</p>
+            <p class="text-sm text-neutral-400 mb-3">O servidor HTTP é iniciado e fica aguardando requisições</p>
+            <p class="text-neutral-300 text-sm">Expõe dois conjuntos de endpoints: /api/* (nativo Ollama) e /v1/* (compatível OpenAI). Claude Code usa o endpoint /v1/chat/completions.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -313,8 +285,8 @@
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">API em localhost:11434</h4>
-            <p class="text-sm text-neutral-400 mb-3">Endpoints REST disponêÂ­veis localmente</p>
-            <p class="text-neutral-300 text-sm">Qualquer ferramenta que fale com a API OpenAI pode se conectar mudando apenas a base URL. A compatibilidade êÂ© o que permite usar Ollama com Claude Code sem patches.</p>
+            <p class="text-sm text-neutral-400 mb-3">Endpoints REST disponíveis localmente</p>
+            <p class="text-neutral-300 text-sm">Qualquer ferramenta que fale com a API OpenAI pode se conectar mudando apenas a base URL. A compatibilidade é o que permite usar Ollama com Claude Code sem patches.</p>
           </div>
         </div>
         <div class="flex items-start space-x-4">
@@ -323,45 +295,45 @@
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Claude Code se Conecta</h4>
-            <p class="text-sm text-neutral-400 mb-3">CC envia requisiêÂ§êÂµes para o Ollama em vez da Anthropic</p>
-            <p class="text-neutral-300 text-sm">Via ANTHROPIC_BASE_URL apontando para localhost:11434, todas as chamadas sêÂ£o redirecionadas. O modelo local responde como se fosse um modelo Anthropic.</p>
+            <p class="text-sm text-neutral-400 mb-3">CC envia requisições para o Ollama em vez da Anthropic</p>
+            <p class="text-neutral-300 text-sm">Via ANTHROPIC_BASE_URL apontando para localhost:11434, todas as chamadas são redirecionadas. O modelo local responde como se fosse um modelo Anthropic.</p>
           </div>
         </div>
       </div>
 
       <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸âÅ</span> Endpoints Principais
+          <span class="mr-2">🔌</span> Endpoints Principais
         </h3>
         <ul class="space-y-2 text-neutral-300">
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span><code class="bg-dark-700 px-1 rounded text-sm">GET :11434/api/tags</code> ê¢â¬â lista modelos instalados</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span><code class="bg-dark-700 px-1 rounded text-sm">GET :11434/api/tags</code> — lista modelos instalados</span>
           </li>
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span><code class="bg-dark-700 px-1 rounded text-sm">POST :11434/api/generate</code> ê¢â¬â geraêÂ§êÂ£o de texto (nativo)</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span><code class="bg-dark-700 px-1 rounded text-sm">POST :11434/api/generate</code> — geração de texto (nativo)</span>
           </li>
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span><code class="bg-dark-700 px-1 rounded text-sm">POST :11434/v1/chat/completions</code> ê¢â¬â chat (compatêÂ­vel OpenAI)</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span><code class="bg-dark-700 px-1 rounded text-sm">POST :11434/v1/chat/completions</code> — chat (compatível OpenAI)</span>
           </li>
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span><code class="bg-dark-700 px-1 rounded text-sm">GET :11434/v1/models</code> ê¢â¬â lista modelos (formato OpenAI)</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span><code class="bg-dark-700 px-1 rounded text-sm">GET :11434/v1/models</code> — lista modelos (formato OpenAI)</span>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 4: Requisitos de hardware -->
+    <!-- SEÇÃO 4: Requisitos de hardware -->
     <section id="topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ» Requisitos de Hardware</h2>
+        <h2 class="text-2xl font-bold">💻 Requisitos de Hardware</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        O hardware disponêÂ­vel êÂ© o fator limitante principal ao usar Ollama. <strong class="text-purple-400">RAM êÂ© o gargalo</strong> ê¢â¬â o modelo precisa caber inteiro na memêÂ³ria (RAM ou VRAM) para rodar com velocidade aceitêÂ¡vel.
+        O hardware disponível é o fator limitante principal ao usar Ollama. <strong class="text-purple-400">RAM é o gargalo</strong> — o modelo precisa caber inteiro na memória (RAM ou VRAM) para rodar com velocidade aceitável.
       </p>
 
       <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
@@ -372,7 +344,7 @@
           <table class="w-full text-sm">
             <thead>
               <tr class="border-b border-dark-600">
-                <th class="text-left p-4 text-neutral-400">RAM DisponêÂ­vel</th>
+                <th class="text-left p-4 text-neutral-400">RAM Disponível</th>
                 <th class="text-left p-4 text-neutral-400">Tamanho Suportado</th>
                 <th class="text-left p-4 text-neutral-400">Modelos Recomendados</th>
                 <th class="text-left p-4 text-neutral-400">Performance</th>
@@ -381,13 +353,13 @@
             <tbody class="divide-y divide-dark-600">
               <tr>
                 <td class="p-4 font-medium text-neutral-300">8 GB</td>
-                <td class="p-4 text-neutral-400">7B ê¢â¬â 8B</td>
+                <td class="p-4 text-neutral-400">7B – 8B</td>
                 <td class="p-4 text-neutral-400">granite3.3:8b, glm-4.7-flash:9b</td>
                 <td class="p-4"><span class="text-yellow-400">Moderada</span></td>
               </tr>
               <tr>
                 <td class="p-4 font-medium text-neutral-300">16 GB</td>
-                <td class="p-4 text-neutral-400">14B ê¢â¬â 20B</td>
+                <td class="p-4 text-neutral-400">14B – 20B</td>
                 <td class="p-4 text-neutral-400">devstral-2-small:24b (quantizado)</td>
                 <td class="p-4"><span class="text-emerald-400">Boa</span></td>
               </tr>
@@ -399,13 +371,13 @@
               </tr>
               <tr>
                 <td class="p-4 font-medium text-neutral-300">Apple Silicon 24GB</td>
-                <td class="p-4 text-neutral-400">24B (memêÂ³ria unificada)</td>
+                <td class="p-4 text-neutral-400">24B (memória unificada)</td>
                 <td class="p-4 text-neutral-400">devstral-2-small:24b</td>
                 <td class="p-4"><span class="text-purple-400">Excelente</span></td>
               </tr>
               <tr>
                 <td class="p-4 font-medium text-neutral-300">GPU 8GB VRAM</td>
-                <td class="p-4 text-neutral-400">7B ê¢â¬â 8B (na GPU)</td>
+                <td class="p-4 text-neutral-400">7B – 8B (na GPU)</td>
                 <td class="p-4 text-neutral-400">granite3.3:8b</td>
                 <td class="p-4"><span class="text-purple-400">Excelente</span></td>
               </tr>
@@ -422,30 +394,30 @@
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-          <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> AtenêÂ§êÂ£o: CPU sem GPU
+          <span class="mr-2">⚠️</span> Atenção: CPU sem GPU
         </h3>
-        <p class="text-neutral-300">Sem GPU, Ollama usa a CPU para inferêÂªncia. <strong>Funciona, mas êÂ© muito mais lento</strong> ê¢â¬â espere 5-20 tokens/segundo em vez de 30-100+. Para Claude Code, onde latêÂªncia impacta produtividade, considere GPU ou usar modelos menores.</p>
+        <p class="text-neutral-300">Sem GPU, Ollama usa a CPU para inferência. <strong>Funciona, mas é muito mais lento</strong> — espere 5-20 tokens/segundo em vez de 30-100+. Para Claude Code, onde latência impacta produtividade, considere GPU ou usar modelos menores.</p>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 5: Instalando Ollama -->
+    <!-- SEÇÃO 5: Instalando Ollama -->
     <section id="topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold">ê¢Â¬â¡ê¯Â¸Â Instalando Ollama</h2>
+        <h2 class="text-2xl font-bold">⬇️ Instalando Ollama</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        A instalaêÂ§êÂ£o do Ollama êÂ© deliberadamente simples. No Linux e Mac, <strong class="text-purple-400">um êÂºnico comando</strong> faz tudo. No Windows, hêÂ¡ um instalador grêÂ¡fico. Em todos os casos, o servidor inicia automaticamente apêÂ³s a instalaêÂ§êÂ£o.
+        A instalação do Ollama é deliberadamente simples. No Linux e Mac, <strong class="text-purple-400">um único comando</strong> faz tudo. No Windows, há um instalador gráfico. Em todos os casos, o servidor inicia automaticamente após a instalação.
       </p>
 
       <div class="space-y-6 mb-6">
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center">
-            <span class="text-purple-400 text-lg">ê°Å¸ÂÂ§</span>
+            <span class="text-purple-400 text-lg">🐧</span>
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-            <h4 class="font-semibold text-white mb-2">Linux ê¢â¬â 1 comando</h4>
-            <p class="text-sm text-neutral-400 mb-3">Instala e configura o serviêÂ§o systemd automaticamente</p>
+            <h4 class="font-semibold text-white mb-2">Linux — 1 comando</h4>
+            <p class="text-sm text-neutral-400 mb-3">Instala e configura o serviço systemd automaticamente</p>
             <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
               <code class="text-green-400">curl -fsSL https://ollama.com/install.sh | sh</code>
             </div>
@@ -453,22 +425,22 @@
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center">
-            <span class="text-purple-400 text-lg">ê°Å¸ÂÅ½</span>
+            <span class="text-purple-400 text-lg">🍎</span>
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-            <h4 class="font-semibold text-white mb-2">macOS ê¢â¬â 2 opêÂ§êÂµes</h4>
-            <p class="text-sm text-neutral-400 mb-3">Instalador grêÂ¡fico (.dmg) ou via Homebrew</p>
+            <h4 class="font-semibold text-white mb-2">macOS — 2 opções</h4>
+            <p class="text-sm text-neutral-400 mb-3">Instalador gráfico (.dmg) ou via Homebrew</p>
             <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
-              <code class="text-green-400"># OpêÂ§êÂ£o 1: baixar .dmg em ollama.com/download<br># OpêÂ§êÂ£o 2: via Homebrew<br>brew install ollama</code>
+              <code class="text-green-400"># Opção 1: baixar .dmg em ollama.com/download<br># Opção 2: via Homebrew<br>brew install ollama</code>
             </div>
           </div>
         </div>
         <div class="flex items-start space-x-4">
           <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center">
-            <span class="text-purple-400 text-lg">ê°Å¸ÂªÅ¸</span>
+            <span class="text-purple-400 text-lg">🪟</span>
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-            <h4 class="font-semibold text-white mb-2">Windows ê¢â¬â Instalador .exe</h4>
+            <h4 class="font-semibold text-white mb-2">Windows — Instalador .exe</h4>
             <p class="text-sm text-neutral-400 mb-3">Baixar e executar o instalador do site oficial</p>
             <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
               <code class="text-green-400"># Baixar em: ollama.com/download/windows<br># Executar OllamaSetup.exe<br># Ollama inicia automaticamente na bandeja do sistema</code>
@@ -479,63 +451,63 @@
 
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-          <span class="mr-2">ê¢Åâ¦</span> Verificando a InstalaêÂ§êÂ£o
+          <span class="mr-2">✅</span> Verificando a Instalação
         </h3>
-        <p class="text-neutral-300 mb-3">ApêÂ³s instalar, verifique se o servidor estêÂ¡ rodando:</p>
+        <p class="text-neutral-300 mb-3">Após instalar, verifique se o servidor está rodando:</p>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
           <code class="text-green-400">curl http://localhost:11434<br># Deve retornar: "Ollama is running"</code>
         </div>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 6: Comandos bêÂ¡sicos -->
+    <!-- SEÇÃO 6: Comandos básicos -->
     <section id="topico-6" class="mb-12">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-        <h2 class="text-2xl font-bold">ê°Å¸Å½Â® Comandos BêÂ¡sicos</h2>
+        <h2 class="text-2xl font-bold">🎮 Comandos Básicos</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        O CLI do Ollama tem comandos simples e intuitivos para gerenciar todo o ciclo de vida dos modelos. <strong class="text-purple-400">Memorize estes 6 comandos</strong> e vocêÂª terêÂ¡ controle completo sobre seus modelos locais.
+        O CLI do Ollama tem comandos simples e intuitivos para gerenciar todo o ciclo de vida dos modelos. <strong class="text-purple-400">Memorize estes 6 comandos</strong> e você terá controle completo sobre seus modelos locais.
       </p>
 
       <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸Å½Â®</span> ReferêÂªncia de Comandos
+          <span class="mr-2">🎮</span> Referência de Comandos
         </h3>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
-          <code class="text-green-400 whitespace-pre">ollama pull qwen3-coder     # baixar modelo do repositêÂ³rio
+          <code class="text-green-400 whitespace-pre">ollama pull qwen3-coder     # baixar modelo do repositório
 ollama list                  # listar modelos instalados
 ollama run qwen3-coder       # iniciar chat interativo
-ollama serve                 # iniciar servidor (geralmente automêÂ¡tico)
-ollama show qwen3-coder      # ver info do modelo (contexto, parêÂ¢metros)
-ollama rm qwen3-coder        # remover modelo da mêÂ¡quina</code>
+ollama serve                 # iniciar servidor (geralmente automático)
+ollama show qwen3-coder      # ver info do modelo (contexto, parâmetros)
+ollama rm qwen3-coder        # remover modelo da máquina</code>
         </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-          <h4 class="font-semibold text-purple-400 mb-3">ê°Å¸âÂ¥ Gerenciar Modelos</h4>
+          <h4 class="font-semibold text-purple-400 mb-3">📥 Gerenciar Modelos</h4>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li><strong>pull</strong> ê¢â¬â baixa um modelo (retomêÂ¡vel se interrompido)</li>
-            <li><strong>list</strong> ê¢â¬â mostra nome, tamanho e data de download</li>
-            <li><strong>rm</strong> ê¢â¬â remove da mêÂ¡quina (libera espaêÂ§o em disco)</li>
-            <li><strong>show --modelfile</strong> ê¢â¬â mostra parêÂ¢metros internos do modelo</li>
+            <li><strong>pull</strong> — baixa um modelo (retomável se interrompido)</li>
+            <li><strong>list</strong> — mostra nome, tamanho e data de download</li>
+            <li><strong>rm</strong> — remove da máquina (libera espaço em disco)</li>
+            <li><strong>show --modelfile</strong> — mostra parâmetros internos do modelo</li>
           </ul>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-          <h4 class="font-semibold text-purple-400 mb-3">ê°Å¸âÂ¥ê¯Â¸Â Executar e Servir</h4>
+          <h4 class="font-semibold text-purple-400 mb-3">🖥️ Executar e Servir</h4>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li><strong>run</strong> ê¢â¬â abre chat interativo no terminal</li>
-            <li><strong>run --nowordwrap</strong> ê¢â¬â sem quebra de linha automêÂ¡tica</li>
-            <li><strong>serve</strong> ê¢â¬â inicia servidor HTTP na porta 11434</li>
-            <li><strong>ps</strong> ê¢â¬â lista modelos carregados na memêÂ³ria</li>
+            <li><strong>run</strong> — abre chat interativo no terminal</li>
+            <li><strong>run --nowordwrap</strong> — sem quebra de linha automática</li>
+            <li><strong>serve</strong> — inicia servidor HTTP na porta 11434</li>
+            <li><strong>ps</strong> — lista modelos carregados na memória</li>
           </ul>
         </div>
       </div>
 
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-          <span class="mr-2">ê°Å¸âÂ¡</span> Dica: Verificar Contexto do Modelo
+          <span class="mr-2">💡</span> Dica: Verificar Contexto do Modelo
         </h3>
         <p class="text-neutral-300 mb-3">Antes de usar um modelo com Claude Code, verifique o tamanho da janela de contexto:</p>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
@@ -549,64 +521,64 @@ ollama rm qwen3-coder        # remover modelo da mêÂ¡quina</code>
     <section class="mb-12">
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
         <h2 class="text-2xl font-bold mb-6 flex items-center">
-          <span class="mr-3">ê°Å¸ââ¹</span> Resumo do MêÂ³dulo
+          <span class="mr-3">📋</span> Resumo do Módulo
         </h2>
         <div class="space-y-4 mb-8">
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">Ollama êÂ© um servidor local</strong>
-              <span class="text-neutral-400"> ê¢â¬â roda LLMs na sua mêÂ¡quina sem enviar dados para a nuvem</span>
+              <strong class="text-white">Ollama é um servidor local</strong>
+              <span class="text-neutral-400"> — roda LLMs na sua máquina sem enviar dados para a nuvem</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">API compatêÂ­vel com OpenAI</strong>
-              <span class="text-neutral-400"> ê¢â¬â em localhost:11434, permite conectar Claude Code sem modificaêÂ§êÂµes</span>
+              <strong class="text-white">API compatível com OpenAI</strong>
+              <span class="text-neutral-400"> — em localhost:11434, permite conectar Claude Code sem modificações</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">RAM êÂ© o gargalo principal</strong>
-              <span class="text-neutral-400"> ê¢â¬â 8GB para modelos 7B, 16GB para 14B, 32GB para 30B+</span>
+              <strong class="text-white">RAM é o gargalo principal</strong>
+              <span class="text-neutral-400"> — 8GB para modelos 7B, 16GB para 14B, 32GB para 30B+</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">InstalaêÂ§êÂ£o em 1 linha</strong>
-              <span class="text-neutral-400"> ê¢â¬â curl no Linux/Mac, .exe no Windows</span>
+              <strong class="text-white">Instalação em 1 linha</strong>
+              <span class="text-neutral-400"> — curl no Linux/Mac, .exe no Windows</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
               <strong class="text-white">6 comandos essenciais</strong>
-              <span class="text-neutral-400"> ê¢â¬â pull, list, run, serve, show, rm</span>
+              <span class="text-neutral-400"> — pull, list, run, serve, show, rm</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">100% gratuito apêÂ³s download</strong>
-              <span class="text-neutral-400"> ê¢â¬â zero custo por token, funciona offline</span>
+              <strong class="text-white">100% gratuito após download</strong>
+              <span class="text-neutral-400"> — zero custo por token, funciona offline</span>
             </div>
           </div>
         </div>
 
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
-          <p class="text-neutral-300">3.2 ê¢â¬â Escolhendo o Modelo Certo: tabelas RAM, modelos recomendados 2026 e benchmarks</p>
+          <h3 class="font-semibold text-purple-400 mb-2">Próximo Módulo:</h3>
+          <p class="text-neutral-300">3.2 — Escolhendo o Modelo Certo: tabelas RAM, modelos recomendados 2026 e benchmarks</p>
         </div>
 
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">
-            ê¢â Â Voltar para Trilha 3
+            ← Voltar para Trilha 3
           </a>
           <a href="modulo-3-2.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">
-            PrêÂ³ximo MêÂ³dulo ê¢â â
+            Próximo Módulo →
           </a>
         </div>
       </div>
@@ -616,7 +588,7 @@ ollama rm qwen3-coder        # remover modelo da mêÂ¡quina</code>
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Claude Code Open - 2026 | <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p>
+      <p>Claude Code Open - 2026 | <a href="https://linnoff88-dev.github.io/arckhe-ccopen" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></p>
     </div>
   </footer>
 

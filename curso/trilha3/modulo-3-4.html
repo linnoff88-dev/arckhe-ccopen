@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MêÂ³dulo 3.4: vLLM ê¢â¬â Alternativa AvanêÂ§ada | Claude Code Open</title>
+  <title>Módulo 3.4: vLLM — Alternativa Avançada | Claude Code Open</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -49,35 +49,7 @@
     html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -87,18 +59,18 @@
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ê°Å¸Â¤â</span>
+            <span class="text-2xl">🤖</span>
             <span class="font-bold text-lg hidden sm:inline">Claude Code Open</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-ccopen" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
             <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
           </a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors">
-            <span class="sm:hidden">T2</span><span class="hidden sm:inline">InstalaêÂ§êÂ£o</span>
+            <span class="sm:hidden">T2</span><span class="hidden sm:inline">Instalação</span>
           </a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10">
             <span class="sm:hidden">T3</span><span class="hidden sm:inline">Ollama Local</span>
@@ -107,7 +79,7 @@
             <span class="sm:hidden">T4</span><span class="hidden sm:inline">OpenRouter</span>
           </a>
           <a href="../trilha5/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors">
-            <span class="sm:hidden">T5</span><span class="hidden sm:inline">Na PrêÂ¡tica</span>
+            <span class="sm:hidden">T5</span><span class="hidden sm:inline">Na Prática</span>
           </a>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
             <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20">
@@ -125,11 +97,11 @@
   <!-- BREADCRUMB -->
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-purple-400">InêÂ­cio</a>
+      <a href="../../index.html" class="hover:text-purple-400">Início</a>
       <span>/</span>
       <a href="index.html" class="hover:text-purple-400">Trilha 3</a>
       <span>/</span>
-      <span class="text-purple-400">MêÂ³dulo 3.4</span>
+      <span class="text-purple-400">Módulo 3.4</span>
     </div>
   </nav>
 
@@ -137,22 +109,22 @@
   <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">
-        MêâDULO 3.4
+        MÓDULO 3.4
       </span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Å¡â¬ vLLM ê¢â¬â Alternativa AvanêÂ§ada</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">vLLM êÂ© uma opêÂ§êÂ£o de alta performance para quem tem GPU dedicada. Ideal para VPS com GPU ou workstations. Configure e conecte ao Claude Code.</p>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">🚀 vLLM — Alternativa Avançada</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">vLLM é uma opção de alta performance para quem tem GPU dedicada. Ideal para VPS com GPU ou workstations. Configure e conecte ao Claude Code.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">6</div>
-          <div class="text-xs text-neutral-400">TêÂ³picos</div>
+          <div class="text-xs text-neutral-400">Tópicos</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">35</div>
           <div class="text-xs text-neutral-400">Minutos</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-          <div class="text-xl font-bold text-purple-400">AvanêÂ§.</div>
-          <div class="text-xs text-neutral-400">NêÂ­vel</div>
+          <div class="text-xl font-bold text-purple-400">Avanç.</div>
+          <div class="text-xs text-neutral-400">Nível</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">GPU</div>
@@ -164,46 +136,46 @@
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
-    <!-- SEêâ¡êÆO 1: O que êÂ© vLLM -->
+    <!-- SEÇÃO 1: O que é vLLM -->
     <section id="topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold">ê°Å¸Å¡â¬ O que êÂ© vLLM</h2>
+        <h2 class="text-2xl font-bold">🚀 O que é vLLM</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        vLLM êÂ© um framework de serving de modelos LLM desenvolvido na UC Berkeley. Usa uma têÂ©cnica chamada <strong class="text-purple-400">PagedAttention</strong> que gerencia o KV-cache de forma muito mais eficiente que implementaêÂ§êÂµes tradicionais, resultando em throughput atêÂ© 10x superior.
+        vLLM é um framework de serving de modelos LLM desenvolvido na UC Berkeley. Usa uma técnica chamada <strong class="text-purple-400">PagedAttention</strong> que gerencia o KV-cache de forma muito mais eficiente que implementações tradicionais, resultando em throughput até 10x superior.
       </p>
 
       <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸Å¡â¬</span> PagedAttention: O Diferencial do vLLM
+          <span class="mr-2">🚀</span> PagedAttention: O Diferencial do vLLM
         </h3>
-        <p class="text-neutral-300 mb-4">O KV-cache (armazenamento de atenêÂ§êÂ£o) êÂ© o gargalo principal em serving de LLMs. PagedAttention resolve isso usando memêÂ³ria virtual paginada, similar ao que o sistema operacional faz com memêÂ³ria RAM.</p>
+        <p class="text-neutral-300 mb-4">O KV-cache (armazenamento de atenção) é o gargalo principal em serving de LLMs. PagedAttention resolve isso usando memória virtual paginada, similar ao que o sistema operacional faz com memória RAM.</p>
         <ul class="space-y-2 text-neutral-300">
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span><strong>Sem fragmentaêÂ§êÂ£o</strong> ê¢â¬â memêÂ³ria êÂ© alocada em pêÂ¡ginas fixas, sem desperdêÂ­cio</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span><strong>Sem fragmentação</strong> — memória é alocada em páginas fixas, sem desperdício</span>
           </li>
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span><strong>Continuous batching</strong> ê¢â¬â processa mêÂºltiplas requisiêÂ§êÂµes simultaneamente sem latêÂªncia extra</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span><strong>Continuous batching</strong> — processa múltiplas requisições simultaneamente sem latência extra</span>
           </li>
           <li class="flex items-start space-x-2">
-            <span class="text-purple-400 mt-1">ê¢â¬Â¢</span>
-            <span><strong>UtilizaêÂ§êÂ£o de VRAM</strong> ê¢â¬â usa 80-95% da VRAM disponêÂ­vel eficientemente</span>
+            <span class="text-purple-400 mt-1">•</span>
+            <span><strong>Utilização de VRAM</strong> — usa 80-95% da VRAM disponível eficientemente</span>
           </li>
         </ul>
       </div>
 
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸âÅ </span> Benchmarks de Throughput
+          <span class="mr-2">📊</span> Benchmarks de Throughput
         </h3>
         <div class="overflow-x-auto">
           <table class="w-full text-sm">
             <thead>
               <tr class="border-b border-dark-600">
-                <th class="text-left p-3 text-neutral-400">CenêÂ¡rio</th>
+                <th class="text-left p-3 text-neutral-400">Cenário</th>
                 <th class="text-left p-3 text-neutral-400">Ollama</th>
                 <th class="text-left p-3 text-neutral-400">vLLM</th>
                 <th class="text-left p-3 text-neutral-400">Ganho</th>
@@ -211,19 +183,19 @@
             </thead>
             <tbody class="divide-y divide-dark-600">
               <tr>
-                <td class="p-3 text-neutral-300">1 usuêÂ¡rio, Llama 7B, A100</td>
+                <td class="p-3 text-neutral-300">1 usuário, Llama 7B, A100</td>
                 <td class="p-3 text-neutral-400">~80 tok/s</td>
                 <td class="p-3 text-emerald-400">~120 tok/s</td>
                 <td class="p-3 text-emerald-400">1.5x</td>
               </tr>
               <tr>
-                <td class="p-3 text-neutral-300">10 usuêÂ¡rios, Llama 7B, A100</td>
+                <td class="p-3 text-neutral-300">10 usuários, Llama 7B, A100</td>
                 <td class="p-3 text-neutral-400">~15 tok/s</td>
                 <td class="p-3 text-emerald-400">~800 tok/s</td>
                 <td class="p-3 text-emerald-400">50x</td>
               </tr>
               <tr>
-                <td class="p-3 text-neutral-300">1 usuêÂ¡rio, 30B, RTX 4090</td>
+                <td class="p-3 text-neutral-300">1 usuário, 30B, RTX 4090</td>
                 <td class="p-3 text-neutral-400">~25 tok/s</td>
                 <td class="p-3 text-emerald-400">~45 tok/s</td>
                 <td class="p-3 text-emerald-400">1.8x</td>
@@ -231,47 +203,47 @@
             </tbody>
           </table>
         </div>
-        <p class="text-neutral-500 text-xs mt-3">* Valores aproximados, variam por hardware e configuraêÂ§êÂ£o</p>
+        <p class="text-neutral-500 text-xs mt-3">* Valores aproximados, variam por hardware e configuração</p>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 2: vLLM vs Ollama -->
+    <!-- SEÇÃO 2: vLLM vs Ollama -->
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â vLLM vs Ollama</h2>
+        <h2 class="text-2xl font-bold">⚖️ vLLM vs Ollama</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        Cada ferramenta tem seu nicho ideal. A regra geral: <strong class="text-purple-400">Ollama para uso pessoal sem GPU</strong>, <strong class="text-purple-400">vLLM para servidores com GPU ou uso multi-usuêÂ¡rio</strong>.
+        Cada ferramenta tem seu nicho ideal. A regra geral: <strong class="text-purple-400">Ollama para uso pessoal sem GPU</strong>, <strong class="text-purple-400">vLLM para servidores com GPU ou uso multi-usuário</strong>.
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-6">
-          <h4 class="font-bold text-purple-400 mb-4 text-lg">ê°Å¸Â¦â¢ Ollama</h4>
+          <h4 class="font-bold text-purple-400 mb-4 text-lg">🦙 Ollama</h4>
           <ul class="space-y-3 text-neutral-300 text-sm">
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>InstalaêÂ§êÂ£o em 1 comando, sem dependêÂªncias</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Instalação em 1 comando, sem dependências</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
+              <span class="text-emerald-400">✓</span>
               <span>Funciona sem GPU (CPU apenas)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
+              <span class="text-emerald-400">✓</span>
               <span>Interface web embutida (localhost:11434)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>Gerenciamento fêÂ¡cil de modelos (pull/rm)</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Gerenciamento fácil de modelos (pull/rm)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>Menor throughput com mêÂºltiplos usuêÂ¡rios</span>
+              <span class="text-red-400">✗</span>
+              <span>Menor throughput com múltiplos usuários</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>Menos configurêÂ¡vel para otimizaêÂ§êÂµes avanêÂ§adas</span>
+              <span class="text-red-400">✗</span>
+              <span>Menos configurável para otimizações avançadas</span>
             </li>
           </ul>
           <div class="mt-4 p-3 bg-purple-500/10 rounded-lg text-sm text-purple-400 font-medium">
@@ -279,48 +251,48 @@
           </div>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-          <h4 class="font-bold text-neutral-300 mb-4 text-lg">ê°Å¸Å¡â¬ vLLM</h4>
+          <h4 class="font-bold text-neutral-300 mb-4 text-lg">🚀 vLLM</h4>
           <ul class="space-y-3 text-neutral-300 text-sm">
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
+              <span class="text-emerald-400">✓</span>
               <span>Throughput muito superior com GPU dedicada</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>Continuous batching (mêÂºltiplos usuêÂ¡rios)</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Continuous batching (múltiplos usuários)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
+              <span class="text-emerald-400">✓</span>
               <span>Suporta tensor parallelism (multi-GPU)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-emerald-400">ê¢Åâ</span>
-              <span>Muitas opêÂ§êÂµes de quantizaêÂ§êÂ£o (AWQ, GPTQ, FP8)</span>
+              <span class="text-emerald-400">✓</span>
+              <span>Muitas opções de quantização (AWQ, GPTQ, FP8)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>InstalaêÂ§êÂ£o complexa (CUDA, Python, PyTorch)</span>
+              <span class="text-red-400">✗</span>
+              <span>Instalação complexa (CUDA, Python, PyTorch)</span>
             </li>
             <li class="flex items-start space-x-2">
-              <span class="text-red-400">ê¢Åâ</span>
-              <span>Requer GPU NVIDIA (CUDA) para mêÂ¡xima performance</span>
+              <span class="text-red-400">✗</span>
+              <span>Requer GPU NVIDIA (CUDA) para máxima performance</span>
             </li>
           </ul>
           <div class="mt-4 p-3 bg-dark-700 rounded-lg text-sm text-neutral-400 font-medium">
-            Ideal para: servidores GPU, VPS GPU, times com mêÂºltiplos devs
+            Ideal para: servidores GPU, VPS GPU, times com múltiplos devs
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 3: Instalando vLLM -->
+    <!-- SEÇÃO 3: Instalando vLLM -->
     <section id="topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ÂÂ Instalando vLLM</h2>
+        <h2 class="text-2xl font-bold">🐍 Instalando vLLM</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        vLLM êÂ© instalado via pip e requer um ambiente Python configurado corretamente. <strong class="text-purple-400">VersêÂµes especêÂ­ficas de CUDA e PyTorch sêÂ£o crêÂ­ticas</strong> ê¢â¬â use o guia abaixo para evitar conflitos de dependêÂªncia.
+        vLLM é instalado via pip e requer um ambiente Python configurado corretamente. <strong class="text-purple-400">Versões específicas de CUDA e PyTorch são críticas</strong> — use o guia abaixo para evitar conflitos de dependência.
       </p>
 
       <div class="space-y-6 mb-6">
@@ -330,11 +302,11 @@
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Verificar Requisitos</h4>
-            <p class="text-sm text-neutral-400 mb-3">Checar versêÂ£o do CUDA e Python antes de instalar</p>
+            <p class="text-sm text-neutral-400 mb-3">Checar versão do CUDA e Python antes de instalar</p>
             <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
-              <code class="text-green-400 whitespace-pre">nvidia-smi          # ver versêÂ£o CUDA e GPU
+              <code class="text-green-400 whitespace-pre">nvidia-smi          # ver versão CUDA e GPU
 python3 --version   # precisa 3.9+
-# CUDA mêÂ­nimo: 11.8 (recomendado: 12.x)</code>
+# CUDA mínimo: 11.8 (recomendado: 12.x)</code>
             </div>
           </div>
         </div>
@@ -344,7 +316,7 @@ python3 --version   # precisa 3.9+
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Criar Ambiente Virtual</h4>
-            <p class="text-sm text-neutral-400 mb-3">Isolar dependêÂªncias do vLLM do sistema</p>
+            <p class="text-sm text-neutral-400 mb-3">Isolar dependências do vLLM do sistema</p>
             <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
               <code class="text-green-400 whitespace-pre">python3 -m venv vllm-env
 source vllm-env/bin/activate  # Linux/Mac
@@ -358,11 +330,11 @@ source vllm-env/bin/activate  # Linux/Mac
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Instalar vLLM</h4>
-            <p class="text-sm text-neutral-400 mb-3">InstalaêÂ§êÂ£o padrêÂ£o via pip (demora 5-15 min)</p>
+            <p class="text-sm text-neutral-400 mb-3">Instalação padrão via pip (demora 5-15 min)</p>
             <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
               <code class="text-green-400 whitespace-pre">pip install vllm
 
-# Para mêÂ¡xima performance com Flash Attention:
+# Para máxima performance com Flash Attention:
 pip install vllm[flash-attn]  # GPUs Ampere+ (RTX 30xx/40xx, A100)</code>
             </div>
           </div>
@@ -372,11 +344,11 @@ pip install vllm[flash-attn]  # GPUs Ampere+ (RTX 30xx/40xx, A100)</code>
             <span class="text-purple-400 font-bold">4</span>
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-            <h4 class="font-semibold text-white mb-2">Verificar InstalaêÂ§êÂ£o</h4>
+            <h4 class="font-semibold text-white mb-2">Verificar Instalação</h4>
             <p class="text-sm text-neutral-400 mb-3">Confirmar que vLLM foi instalado corretamente</p>
             <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
               <code class="text-green-400 whitespace-pre">python -c "import vllm; print(vllm.__version__)"
-# Deve mostrar a versêÂ£o instalada, ex: 0.6.x</code>
+# Deve mostrar a versão instalada, ex: 0.6.x</code>
             </div>
           </div>
         </div>
@@ -384,29 +356,29 @@ pip install vllm[flash-attn]  # GPUs Ampere+ (RTX 30xx/40xx, A100)</code>
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center">
-          <span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Erros Comuns na InstalaêÂ§êÂ£o
+          <span class="mr-2">⚠️</span> Erros Comuns na Instalação
         </h3>
         <ul class="space-y-2 text-neutral-300 text-sm">
           <li><strong>CUDA version mismatch:</strong> use <code class="bg-dark-700 px-1 rounded">pip install vllm --extra-index-url https://download.pytorch.org/whl/cu121</code> para CUDA 12.1</li>
           <li><strong>torch not found:</strong> instale PyTorch antes: <code class="bg-dark-700 px-1 rounded">pip install torch torchvision</code></li>
-          <li><strong>Out of memory durante import:</strong> verifique VRAM disponêÂ­vel com <code class="bg-dark-700 px-1 rounded">nvidia-smi</code></li>
+          <li><strong>Out of memory durante import:</strong> verifique VRAM disponível com <code class="bg-dark-700 px-1 rounded">nvidia-smi</code></li>
         </ul>
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 4: Rodando um modelo -->
+    <!-- SEÇÃO 4: Rodando um modelo -->
     <section id="topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-        <h2 class="text-2xl font-bold">ê¢âÂ¶ê¯Â¸Â Rodando um Modelo com vLLM</h2>
+        <h2 class="text-2xl font-bold">▶️ Rodando um Modelo com vLLM</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        O servidor vLLM êÂ© iniciado via Python com o mêÂ³dulo <code class="bg-dark-700 px-2 py-0.5 rounded text-sm">api_server</code>. Os modelos sêÂ£o <strong class="text-purple-400">baixados automaticamente do HuggingFace</strong> na primeira execuêÂ§êÂ£o.
+        O servidor vLLM é iniciado via Python com o módulo <code class="bg-dark-700 px-2 py-0.5 rounded text-sm">api_server</code>. Os modelos são <strong class="text-purple-400">baixados automaticamente do HuggingFace</strong> na primeira execução.
       </p>
 
       <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-          <span class="mr-2">ê¢âÂ¶ê¯Â¸Â</span> Comando de InicializaêÂ§êÂ£o
+          <span class="mr-2">▶️</span> Comando de Inicialização
         </h3>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto mb-4">
           <code class="text-green-400 whitespace-pre">python -m vllm.entrypoints.openai.api_server \
@@ -414,18 +386,18 @@ pip install vllm[flash-attn]  # GPUs Ampere+ (RTX 30xx/40xx, A100)</code>
   --port 8000 \
   --gpu-memory-utilization 0.9</code>
         </div>
-        <p class="text-neutral-400 text-sm">Na primeira execuêÂ§êÂ£o, o modelo (~20GB) serêÂ¡ baixado do HuggingFace. ExecuêÂ§êÂµes subsequentes carregam do cache local.</p>
+        <p class="text-neutral-400 text-sm">Na primeira execução, o modelo (~20GB) será baixado do HuggingFace. Execuções subsequentes carregam do cache local.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-          <h4 class="font-semibold text-purple-400 mb-3">ParêÂ¢metros Essenciais</h4>
+          <h4 class="font-semibold text-purple-400 mb-3">Parâmetros Essenciais</h4>
           <ul class="space-y-2 text-neutral-300 text-sm">
-            <li><code class="bg-dark-700 px-1 rounded">--model</code> ê¢â¬â ID do modelo no HuggingFace</li>
-            <li><code class="bg-dark-700 px-1 rounded">--port</code> ê¢â¬â porta HTTP (padrêÂ£o: 8000)</li>
-            <li><code class="bg-dark-700 px-1 rounded">--gpu-memory-utilization</code> ê¢â¬â % da VRAM a usar (0.0-1.0)</li>
-            <li><code class="bg-dark-700 px-1 rounded">--max-model-len</code> ê¢â¬â limitar contexto mêÂ¡ximo</li>
-            <li><code class="bg-dark-700 px-1 rounded">--served-model-name</code> ê¢â¬â alias para o modelo</li>
+            <li><code class="bg-dark-700 px-1 rounded">--model</code> — ID do modelo no HuggingFace</li>
+            <li><code class="bg-dark-700 px-1 rounded">--port</code> — porta HTTP (padrão: 8000)</li>
+            <li><code class="bg-dark-700 px-1 rounded">--gpu-memory-utilization</code> — % da VRAM a usar (0.0-1.0)</li>
+            <li><code class="bg-dark-700 px-1 rounded">--max-model-len</code> — limitar contexto máximo</li>
+            <li><code class="bg-dark-700 px-1 rounded">--served-model-name</code> — alias para o modelo</li>
           </ul>
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
@@ -441,7 +413,7 @@ THUDM/glm-4-flash</code>
 
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-          <span class="mr-2">ê°Å¸âÂ</span> Token HuggingFace (se necessêÂ¡rio)
+          <span class="mr-2">🔐</span> Token HuggingFace (se necessário)
         </h3>
         <p class="text-neutral-300 mb-3">Alguns modelos exigem token de acesso ao HuggingFace:</p>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
@@ -454,28 +426,28 @@ python -m vllm.entrypoints.openai.api_server \
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 5: Conectando CC ao vLLM -->
+    <!-- SEÇÃO 5: Conectando CC ao vLLM -->
     <section id="topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÅ Conectando Claude Code ao vLLM</h2>
+        <h2 class="text-2xl font-bold">🔌 Conectando Claude Code ao vLLM</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        O processo êÂ© idêÂªntico ao Ollama ê¢â¬â basta mudar a URL e porta. vLLM usa porta 8000 por padrêÂ£o. <strong class="text-purple-400">O mesmo mecanismo ANTHROPIC_BASE_URL funciona para qualquer servidor OpenAI-compatêÂ­vel</strong>.
+        O processo é idêntico ao Ollama — basta mudar a URL e porta. vLLM usa porta 8000 por padrão. <strong class="text-purple-400">O mesmo mecanismo ANTHROPIC_BASE_URL funciona para qualquer servidor OpenAI-compatível</strong>.
       </p>
 
       <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸âÅ</span> ConfiguraêÂ§êÂ£o Completa
+          <span class="mr-2">🔌</span> Configuração Completa
         </h3>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto mb-4">
-          <code class="text-green-400 whitespace-pre"># Passo 1: Iniciar o servidor vLLM (mantêÂª-lo rodando)
+          <code class="text-green-400 whitespace-pre"># Passo 1: Iniciar o servidor vLLM (mantê-lo rodando)
 python -m vllm.entrypoints.openai.api_server \
   --model Qwen/Qwen2.5-Coder-32B-Instruct \
   --port 8000 \
   --gpu-memory-utilization 0.9 &amp;
 
-# Passo 2: Configurar variêÂ¡veis para Claude Code
+# Passo 2: Configurar variáveis para Claude Code
 export ANTHROPIC_BASE_URL="http://localhost:8000"
 export ANTHROPIC_AUTH_TOKEN="vllm-token"
 export ANTHROPIC_API_KEY=""
@@ -487,9 +459,9 @@ claude --model Qwen/Qwen2.5-Coder-32B-Instruct</code>
 
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸âÂ¡</span> Usar --served-model-name para Simplificar
+          <span class="mr-2">💡</span> Usar --served-model-name para Simplificar
         </h3>
-        <p class="text-neutral-300 mb-3">Ao invêÂ©s de usar o ID completo do HuggingFace no <code class="bg-dark-700 px-1 rounded">--model</code> do Claude Code, defina um alias ao iniciar o servidor:</p>
+        <p class="text-neutral-300 mb-3">Ao invés de usar o ID completo do HuggingFace no <code class="bg-dark-700 px-1 rounded">--model</code> do Claude Code, defina um alias ao iniciar o servidor:</p>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
           <code class="text-green-400 whitespace-pre"># Iniciar vLLM com alias
 python -m vllm.entrypoints.openai.api_server \
@@ -497,16 +469,16 @@ python -m vllm.entrypoints.openai.api_server \
   --served-model-name qwen-coder \
   --port 8000 ...
 
-# EntêÂ£o no Claude Code usar o alias:
+# Então no Claude Code usar o alias:
 claude --model qwen-coder</code>
         </div>
       </div>
 
       <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-        <h4 class="font-semibold text-purple-400 mb-3">Testar ConexêÂ£o antes do Claude Code</h4>
+        <h4 class="font-semibold text-purple-400 mb-3">Testar Conexão antes do Claude Code</h4>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
           <code class="text-green-400 whitespace-pre">curl http://localhost:8000/v1/models
-# Deve retornar lista de modelos disponêÂ­veis
+# Deve retornar lista de modelos disponíveis
 
 curl http://localhost:8000/v1/chat/completions \
   -H "Content-Type: application/json" \
@@ -516,34 +488,34 @@ curl http://localhost:8000/v1/chat/completions \
       </div>
     </section>
 
-    <!-- SEêâ¡êÆO 6: Performance e otimizaêÂ§êÂµes -->
+    <!-- SEÇÃO 6: Performance e otimizações -->
     <section id="topico-6" class="mb-12">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-        <h2 class="text-2xl font-bold">ê¢Å¡Â¡ Performance e OtimizaêÂ§êÂµes</h2>
+        <h2 class="text-2xl font-bold">⚡ Performance e Otimizações</h2>
       </div>
       <p class="text-neutral-300 mb-6 leading-relaxed">
-        vLLM oferece diversas opêÂ§êÂµes para maximizar performance no seu hardware especêÂ­fico. A principal alavanca êÂ© a <strong class="text-purple-400">quantizaêÂ§êÂ£o</strong> ê¢â¬â permite rodar modelos maiores com mêÂ­nima perda de qualidade.
+        vLLM oferece diversas opções para maximizar performance no seu hardware específico. A principal alavanca é a <strong class="text-purple-400">quantização</strong> — permite rodar modelos maiores com mínima perda de qualidade.
       </p>
 
       <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center">
-          <span class="mr-2">ê°Å¸âÅê¯Â¸Â</span> QuantizaêÂ§êÂ£o: AWQ e GPTQ
+          <span class="mr-2">🗜️</span> Quantização: AWQ e GPTQ
         </h3>
-        <p class="text-neutral-300 mb-4">QuantizaêÂ§êÂ£o reduz o tamanho do modelo comprimindo os pesos. AWQ e GPTQ sêÂ£o os mêÂ©todos mais populares para vLLM:</p>
+        <p class="text-neutral-300 mb-4">Quantização reduz o tamanho do modelo comprimindo os pesos. AWQ e GPTQ são os métodos mais populares para vLLM:</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
           <div class="bg-dark-700 rounded-lg p-4">
             <h5 class="font-semibold text-purple-400 mb-2">AWQ (Recommended)</h5>
             <ul class="space-y-1 text-neutral-300 text-sm">
               <li>Melhor qualidade por tamanho</li>
-              <li>Mais rêÂ¡pido que GPTQ em inferêÂªncia</li>
-              <li>Requer modelo AWQ prêÂ©-quantizado do HF</li>
+              <li>Mais rápido que GPTQ em inferência</li>
+              <li>Requer modelo AWQ pré-quantizado do HF</li>
             </ul>
           </div>
           <div class="bg-dark-700 rounded-lg p-4">
             <h5 class="font-semibold text-neutral-300 mb-2">GPTQ</h5>
             <ul class="space-y-1 text-neutral-300 text-sm">
-              <li>Mais flexêÂ­vel, mais modelos disponêÂ­veis</li>
+              <li>Mais flexível, mais modelos disponíveis</li>
               <li>Levemente mais lento que AWQ</li>
               <li>Boa compatibilidade com hardware antigo</li>
             </ul>
@@ -565,7 +537,7 @@ python -m vllm.entrypoints.openai.api_server \
       </div>
 
       <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-        <h3 class="text-lg font-semibold text-neutral-300 mb-4">ParêÂ¢metros de OtimizaêÂ§êÂ£o Completos</h3>
+        <h3 class="text-lg font-semibold text-neutral-300 mb-4">Parâmetros de Otimização Completos</h3>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
           <code class="text-green-400 whitespace-pre">python -m vllm.entrypoints.openai.api_server \
   --model Qwen/Qwen2.5-Coder-32B-Instruct-AWQ \
@@ -573,15 +545,15 @@ python -m vllm.entrypoints.openai.api_server \
   --port 8000 \
   --gpu-memory-utilization 0.90 \    # % da VRAM (0.85-0.95)
   --max-model-len 65536 \            # limitar contexto = menos RAM
-  --max-num-seqs 32 \                # requisiêÂ§êÂµes simultêÂ¢neas
-  --enable-chunked-prefill \         # melhor latêÂªncia de TTFT
-  --tensor-parallel-size 2           # usar 2 GPUs (se disponêÂ­vel)</code>
+  --max-num-seqs 32 \                # requisições simultâneas
+  --enable-chunked-prefill \         # melhor latência de TTFT
+  --tensor-parallel-size 2           # usar 2 GPUs (se disponível)</code>
         </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-4">
-          <h5 class="font-semibold text-purple-400 mb-2 text-sm">GPU êÅ¡nica (24GB)</h5>
+          <h5 class="font-semibold text-purple-400 mb-2 text-sm">GPU Única (24GB)</h5>
           <div class="bg-dark-700 rounded-lg p-3 text-xs overflow-x-auto">
             <code class="text-green-400 whitespace-pre">--gpu-memory-utilization 0.90
 --max-model-len 65536
@@ -608,7 +580,7 @@ python -m vllm.entrypoints.openai.api_server \
 
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6">
         <h3 class="text-lg font-semibold text-primary mb-3 flex items-center">
-          <span class="mr-2">ê°Å¸âÂ¡</span> Flash Attention 2 (Ganho Significativo)
+          <span class="mr-2">💡</span> Flash Attention 2 (Ganho Significativo)
         </h3>
         <p class="text-neutral-300 mb-3">Para GPUs NVIDIA Ampere ou mais recentes (RTX 30xx, 40xx, A100, H100), habilite Flash Attention 2 para ganho de 20-40% de velocidade:</p>
         <div class="bg-dark-700 rounded-lg p-4 text-sm overflow-x-auto">
@@ -626,60 +598,60 @@ python -m vllm.entrypoints.openai.api_server \
     <section class="mb-12">
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
         <h2 class="text-2xl font-bold mb-6 flex items-center">
-          <span class="mr-3">ê°Å¸ââ¹</span> Resumo do MêÂ³dulo
+          <span class="mr-3">📋</span> Resumo do Módulo
         </h2>
         <div class="space-y-4 mb-8">
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
               <strong class="text-white">vLLM usa PagedAttention</strong>
-              <span class="text-neutral-400"> ê¢â¬â atêÂ© 50x mais throughput que Ollama em cenêÂ¡rios multi-usuêÂ¡rio</span>
+              <span class="text-neutral-400"> — até 50x mais throughput que Ollama em cenários multi-usuário</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
               <strong class="text-white">Requer GPU NVIDIA + CUDA</strong>
-              <span class="text-neutral-400"> ê¢â¬â para mêÂ¡xima performance; instalaêÂ§êÂ£o mais complexa que Ollama</span>
+              <span class="text-neutral-400"> — para máxima performance; instalação mais complexa que Ollama</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">Mesmo mecanismo de conexêÂ£o</strong>
-              <span class="text-neutral-400"> ê¢â¬â ANTHROPIC_BASE_URL="http://localhost:8000" (porta diferente do Ollama)</span>
+              <strong class="text-white">Mesmo mecanismo de conexão</strong>
+              <span class="text-neutral-400"> — ANTHROPIC_BASE_URL="http://localhost:8000" (porta diferente do Ollama)</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">AWQ êÂ© a melhor quantizaêÂ§êÂ£o</strong>
-              <span class="text-neutral-400"> ê¢â¬â melhor qualidade/tamanho, mais rêÂ¡pido que GPTQ</span>
+              <strong class="text-white">AWQ é a melhor quantização</strong>
+              <span class="text-neutral-400"> — melhor qualidade/tamanho, mais rápido que GPTQ</span>
             </div>
           </div>
           <div class="flex items-start space-x-3">
-            <span class="text-purple-400 mt-1">ê¢Åâ</span>
+            <span class="text-purple-400 mt-1">✓</span>
             <div>
-              <strong class="text-white">Flash Attention 2 dêÂ¡ ganho extra</strong>
-              <span class="text-neutral-400"> ê¢â¬â 20-40% em GPUs Ampere+ com pip install flash-attn</span>
+              <strong class="text-white">Flash Attention 2 dá ganho extra</strong>
+              <span class="text-neutral-400"> — 20-40% em GPUs Ampere+ com pip install flash-attn</span>
             </div>
           </div>
         </div>
 
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-purple-400 mb-2">ConclusêÂ£o da Trilha 3:</h3>
-          <p class="text-neutral-300">VocêÂª domina as duas principais opêÂ§êÂµes de LLM local: Ollama para uso pessoal fêÂ¡cil e vLLM para servidores com GPU de alta performance. PrêÂ³xima trilha: OpenRouter para acessar dezenas de modelos via API unificada.</p>
+          <h3 class="font-semibold text-purple-400 mb-2">Conclusão da Trilha 3:</h3>
+          <p class="text-neutral-300">Você domina as duas principais opções de LLM local: Ollama para uso pessoal fácil e vLLM para servidores com GPU de alta performance. Próxima trilha: OpenRouter para acessar dezenas de modelos via API unificada.</p>
         </div>
 
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="modulo-3-3.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">
-            ê¢â Â MêÂ³dulo Anterior
+            ← Módulo Anterior
           </a>
           <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">
-            Voltar êÂ  Trilha 3
+            Voltar à Trilha 3
           </a>
           <a href="../trilha4/index.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">
-            T4: OpenRouter ê¢â â
+            T4: OpenRouter →
           </a>
         </div>
       </div>
@@ -689,7 +661,7 @@ python -m vllm.entrypoints.openai.api_server \
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Claude Code Open - 2026 | <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p>
+      <p>Claude Code Open - 2026 | <a href="https://linnoff88-dev.github.io/arckhe-ccopen" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></p>
     </div>
   </footer>
 
