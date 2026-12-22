@@ -1,22 +1,23 @@
-[![arckhe-ccopen — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccopen/)
-
 # arckhe-ccopen — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-ccopen](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccopen/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-ccopen/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-ccopen/](https://linnoff88-dev.github.io/arckhe-ccopen/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
+- `abc.html`
+- `curso`
+- `index.html`
 
-## Navegação
+## Na mesma família (N14)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-ccopen/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-ccopen)
+Outros projetos do núcleo **N14** — Claude Code / Codex (ferramentas e cursos):
+
+- [claude-code-2-na-pratica](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [claude-gestor-agentes](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/guia/)
+- [medidor-de-limite](https://linnoff88-dev.github.io/arckhe-medidor-de-limite/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-ccopen](https://github.com/linnoff88-dev/arckhe-ccopen)
+ARCKHÉ AI · [arckhe-ccopen](https://github.com/linnoff88-dev/arckhe-ccopen)
